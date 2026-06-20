@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.next/
+out/
+build/
+*.log
+.system_generated/
+knex_migrations/
+.gemini/
